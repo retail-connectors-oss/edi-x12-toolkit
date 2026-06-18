@@ -1,0 +1,9 @@
+{
+  "name": "@sunbrook-eng/edi-x12-toolkit",
+  "version": "1.2.0",
+  "private": true,
+  "description": "TypeScript community fork adding X12 850, 856, and 810 segment tokenizers for third-party logistics sandboxes.",
+  "scripts": {
+    "test": "vitest run --project edi-x12-toolkit"
+  }
+}
